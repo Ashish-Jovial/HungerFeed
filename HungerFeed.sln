@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HungerFeed.Models", "HungerFeed.Models.csproj", "{FE39EE75-81D0-4844-A60F-FF25487016BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HungerFeed.Services", "..\HungerFeed.ModelsConnectivity\HungerFeed.Services.csproj", "{D17F2DD5-D67C-4094-BDDF-3597A4F155D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE39EE75-81D0-4844-A60F-FF25487016BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE39EE75-81D0-4844-A60F-FF25487016BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE39EE75-81D0-4844-A60F-FF25487016BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE39EE75-81D0-4844-A60F-FF25487016BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D17F2DD5-D67C-4094-BDDF-3597A4F155D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D17F2DD5-D67C-4094-BDDF-3597A4F155D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D17F2DD5-D67C-4094-BDDF-3597A4F155D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D17F2DD5-D67C-4094-BDDF-3597A4F155D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {30545CA1-DA71-4404-8119-7634E9DE90BA}
+	EndGlobalSection
+EndGlobal
